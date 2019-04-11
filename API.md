@@ -9,9 +9,9 @@ Current public IP address: 35.245.223.73
 
 ### Params:
 
-**username**: obvious
+ - **username**: obvious
 
-**password**: also obvious, but not hashed yet, that's coming soon
+ - **password**: also obvious, but not hashed yet, that's coming soon
 
 ### Returns:
 JSON of format:
