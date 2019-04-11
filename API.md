@@ -34,9 +34,9 @@ JSON of format:
 
 ### Params:
 
-**username**: obvious
+ - **username**: obvious
 
-**password**: also obvious
+ - **password**: also obvious
 
 ### Returns:
 JSON of format
@@ -56,10 +56,10 @@ JSON of format
 ***
 
 ## /user/logout
-
+**NOTE: This API will change because of the security vulnerability of logging someone else out**
 ### Params:
 
-**username**: obvious
+ - **username**: obvious
 
 ### Returns:
 Nothing yet, don't really know what we plan to do here, but this should work for the site since the `session` variable is what is modified in flask
