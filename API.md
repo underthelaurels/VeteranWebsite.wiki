@@ -13,6 +13,12 @@ Current public IP address: 35.245.223.73
 
  - **password**: also obvious, but not hashed yet, that's coming soon
 
+ - **first_name**: *optional* first name of the user
+
+ - **last_name**: *optional* last name of the user
+
+ - **email**: *optional* email of the user
+
 ### Returns:
 JSON of format:
 
